@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest-950: #06140e;
+  --color-forest-900: #0b2118;
+  --color-forest-800: #122e22;
+  --color-forest-700: #1b3f30;
+  --color-gold-300: #ebd49a;
+  --color-gold-400: #d8b76c;
+  --color-gold-500: #c5a052;
+  --color-gold-600: #9f7d36;
+  --color-ivory: #f7f6f1;
+  --color-stone-beige: #e9e5da;
+  --color-stone-border: #d8d2c3;
+  --color-charcoal: #292b29;
+  --color-charcoal-muted: #5c5f5b;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f7f6f1;
+  color: #292b29;
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slow-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes hero-zoom {
+  0%,
+  100% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 70s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slow-spin-reverse 90s linear infinite;
+}
+
+.animate-hero-zoom {
+  animation: hero-zoom 24s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b2118;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8e7135;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a052;
+}
