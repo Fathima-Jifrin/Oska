@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-montserrat: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
 @theme inline {
   --color-forest-950: #06140e;
   --color-forest-900: #0b2118;
